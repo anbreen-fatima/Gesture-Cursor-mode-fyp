@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+vosk
+sounddevice
+pywin32
+psutil
